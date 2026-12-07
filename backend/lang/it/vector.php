@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-// Italian (machine translation). Keys are the labels as declared in English.
+// Italian (machine translation). Keys are the labels as declared in English; messages are ICU patterns.
 return [
     '1 year' => '1 anno',
     '30 days' => '30 giorni',

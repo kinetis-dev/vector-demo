@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-// Turkish (machine translation). Keys are the labels as declared in English.
+// Turkish (machine translation). Keys are the labels as declared in English; messages are ICU patterns.
 return [
     '1 year' => '1 yıl',
     '30 days' => '30 gün',

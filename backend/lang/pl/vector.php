@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-// Polish (machine translation). Keys are the labels as declared in English.
+// Polish (machine translation). Keys are the labels as declared in English; messages are ICU patterns.
 return [
     '1 year' => '1 rok',
     '30 days' => '30 dni',

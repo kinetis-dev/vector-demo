@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-// Korean (machine translation). Keys are the labels as declared in English.
+// Korean (machine translation). Keys are the labels as declared in English; messages are ICU patterns.
 return [
     '1 year' => '1년',
     '30 days' => '30일',

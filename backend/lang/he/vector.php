@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-// Hebrew (machine translation). Keys are the labels as declared in English.
+// Hebrew (machine translation). Keys are the labels as declared in English; messages are ICU patterns.
 return [
     '1 year' => 'שנה',
     '30 days' => '30 ימים',
